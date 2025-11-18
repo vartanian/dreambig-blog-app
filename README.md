@@ -1,4 +1,5 @@
-# DreamBigTechnologies.com Blog Application
+# DreamBigTechnologies.com 
+# (CLAUDE cli co-pilot build - Blog Application)
 
 A modern full-stack blog application built for DreamBigTechnologies.com, featuring a React frontend and Node.js/Express backend with Prisma ORM.
 
