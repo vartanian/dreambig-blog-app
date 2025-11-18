@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx prisma migrate:*)",
+      "Bash(node server.js:*)",
+      "Bash(curl:*)",
+      "Bash(lsof:*)",
+      "Bash(timeout:*)",
+      "Bash(cat:*)",
+      "Bash(node -e:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
