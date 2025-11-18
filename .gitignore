@@ -82,3 +82,13 @@ tmp/
 # Local development
 .vite
 vite.config.js.timestamp-*
+
+# Database backups (CONTAINS SENSITIVE DATA!)
+backups/
+*.sql
+*.sql.gz
+
+# Backup files
+*.backup
+*.bak
+*.old
